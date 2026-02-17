@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NSL | Nashville Sign & Lighting</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #0a0f0a;
+    color: white;
+}
+
+header {
+    background: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    border-bottom: 3px solid #39ff14;
+}
+
+.logo {
+    height: 60px;
+}
+
+.phone {
+    font-size: 28px;
+    font-weight: 800;
+    color: #39ff14;
+}
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
+    url('https://images.unsplash.com/photo-1581093458791-9d42cc0f8e3c') center/cover;
+    padding: 120px 60px;
+    text-align: left;
+}
+
+.hero h1 {
+    font-size: 52px;
+    max-width: 700px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-top: 20px;
+    max-width: 600px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 30px;
+    background: #39ff14;
+    color: black;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.section {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #39ff14;
+}
+
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card {
+    background: #111;
+    padding: 30px;
+    width: 300px;
+    border: 1px solid #39ff14;
+    border-radius: 8px;
+}
+
+footer {
+    background: black;
+    padding: 40px;
+    text-align: center;
+    border-top: 3px solid #39ff14;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src=[url=https://postimg.cc/tZG9Tm87][img]https://i.postimg.cc/tZG9Tm87/IMG-0041.jpg[/img][/url]
+
+[url=https://postimg.cc/ftQMLg19][img]https://i.postimg.cc/ftQMLg19/transparent-logo.png[/img][/url]
+
+>
+    <div class="phone">Call Now: 629-309-2819</div>
+</header>
+
+<section class="hero">
+    <h1>Professional Electrical Services You Can Trust</h1>
+    <p>NSL is fully licensed, bonded and insured, led by a Master Electrician serving residential and commercial clients throughout Tennessee.</p>
+    <a href="tel:6293092819" class="btn">Call 629-309-2819</a>
+</section>
+
+<section class="section">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Residential Electrical</h3>
+            <p>Panel upgrades, wiring, lighting installation, troubleshooting and more.</p>
+        </div>
+
+        <div class="card">
+            <h3>Commercial Electrical</h3>
+            <p>Build-outs, service upgrades, tenant finish, and full system installs.</p>
+        </div>
+
+        <div class="card">
+            <h3>Sign & Lighting</h3>
+            <p>Sign installation, LED retrofits, repairs, and maintenance services.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" style="background:#111;">
+    <h2>Why Choose NSL?</h2>
+    <p>✔ Fully Licensed, Bonded & Insured<br>
+    ✔ Led by a Master Electrician<br>
+    ✔ Residential & Commercial Specialists<br>
+    ✔ Reliable, Professional & Safety Focused</p>
+</section>
+
+<footer>
+    <h3>Nashville Sign & Lighting (NSL)</h3>
+    <p>629-309-2819</p>
+    <p>Fully Licensed • Bonded • Insured • Master Electrician Led</p>
+</footer>
+
+</body>
+</html>
